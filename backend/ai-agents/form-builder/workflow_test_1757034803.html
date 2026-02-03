@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Inscrição em Curso Online</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            max-width: 800px; 
+            margin: 0 auto; 
+            padding: 20px; 
+            background-color: #f5f5f5;
+        }
+        .form-preview { 
+            background: white; 
+            padding: 30px; 
+            border-radius: 12px; 
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .form-header {
+            margin-bottom: 30px;
+            text-align: center;
+            border-bottom: 2px solid #e9ecef;
+            padding-bottom: 20px;
+        }
+        .form-header h2 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+        .form-header p {
+            color: #6c757d;
+            margin: 0;
+        }
+        .form-field { 
+            margin-bottom: 20px; 
+        }
+        label { 
+            display: block; 
+            margin-bottom: 8px; 
+            font-weight: 600; 
+            color: #2c3e50;
+        }
+        input, select, textarea { 
+            width: 100%; 
+            padding: 12px; 
+            border: 2px solid #e9ecef; 
+            border-radius: 8px; 
+            font-size: 14px;
+            transition: border-color 0.3s ease;
+            box-sizing: border-box;
+        }
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: #007bff;
+            box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+        }
+        .radio-group {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 10px;
+        }
+        .radio-option {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .radio-option input[type="radio"] {
+            width: auto;
+            margin: 0;
+        }
+        .btn-submit { 
+            background: linear-gradient(135deg, #007bff, #0056b3); 
+            color: white; 
+            padding: 15px 30px; 
+            border: none; 
+            border-radius: 8px; 
+            cursor: pointer; 
+            font-size: 16px;
+            font-weight: 600;
+            transition: transform 0.2s ease;
+            display: block;
+            margin: 30px auto 0;
+        }
+        .btn-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 123, 255, 0.3);
+        }
+        .required { 
+            color: #dc3545; 
+            font-weight: bold;
+        }
+        .field-hint {
+            font-size: 12px;
+            color: #6c757d;
+            margin-top: 4px;
+        }
+    </style>
+</head>
+<body>
+    <div class="form-preview">
+        <div class="form-header">
+            <h2>Formulário de Inscrição em Curso Online</h2>
+            <p>Preencha o formulário para se inscrever em um de nossos cursos online</p>
+        </div>
+        <form>
+                    
+            <div class="form-field">
+                <label for="name">Nome Completo <span class="required">*</span></label>
+                <input type="text" id="name" name="name" 
+                       placeholder="Digite seu nome completo" required />
+            </div>
+            
+            <div class="form-field">
+                <label for="email">E-mail <span class="required">*</span></label>
+                <input type="email" id="email" name="email" 
+                       placeholder="Digite seu endereço de e-mail" required />
+            </div>
+            
+            <div class="form-field">
+                <label for="phone">Telefone <span class="required">*</span></label>
+                <input type="phone" id="phone" name="phone" 
+                       placeholder="Digite seu número de telefone" required />
+            </div>
+            
+            <div class="form-field">
+                <label for="course">Curso Desejado <span class="required">*</span></label>
+                <select id="course" name="course" required>
+                    <option value="">Selecione uma opção...</option>
+                    <option value="course1" >Curso 1</option>
+                    <option value="course2" >Curso 2</option>
+                    <option value="course3" >Curso 3</option>
+                </select>
+            </div>
+            
+            <div class="form-field">
+                <label for="motivation">Motivação <span class="required">*</span></label>
+                <textarea id="motivation" name="motivation" rows="4" 
+                          placeholder="Conte-nos o que te motivou a se inscrever neste curso" required></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">✓ Enviar Formulário</button>
+        </form>
+    </div>
+    <script>
+        // Adicionar interatividade simples
+        document.addEventListener('DOMContentLoaded', function() {
+            const form = document.querySelector('form');
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('Este é apenas um preview. O formulário não será enviado.');
+            });
+        });
+    </script>
+</body>
+</html>
+        

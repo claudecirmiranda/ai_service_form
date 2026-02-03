@@ -1,0 +1,136 @@
+{
+  "form_schema": {
+    "id": "dd18945b-0775-4f84-b752-e9063f0c42fa",
+    "name": "Solicitação de Férias",
+    "description": "Formulário para solicitar férias com aprovação do gestor",
+    "fields": [
+      {
+        "id": "nome",
+        "name": "nome",
+        "label": "Nome Completo",
+        "type": "text",
+        "placeholder": "Digite seu nome completo",
+        "default_value": null,
+        "options": null,
+        "validations": [
+          {
+            "type": "required",
+            "value": null,
+            "message": "Este campo é obrigatório"
+          }
+        ],
+        "properties": {},
+        "conditional_logic": null,
+        "order": 1
+      },
+      {
+        "id": "data_inicio",
+        "name": "data_inicio",
+        "label": "Data de Início",
+        "type": "date",
+        "placeholder": null,
+        "default_value": null,
+        "options": null,
+        "validations": [
+          {
+            "type": "required",
+            "value": null,
+            "message": "Este campo é obrigatório"
+          }
+        ],
+        "properties": {},
+        "conditional_logic": null,
+        "order": 2
+      },
+      {
+        "id": "data_fim",
+        "name": "data_fim",
+        "label": "Data de Término",
+        "type": "date",
+        "placeholder": null,
+        "default_value": null,
+        "options": null,
+        "validations": [
+          {
+            "type": "required",
+            "value": null,
+            "message": "Este campo é obrigatório"
+          }
+        ],
+        "properties": {},
+        "conditional_logic": null,
+        "order": 3
+      },
+      {
+        "id": "motivo",
+        "name": "motivo",
+        "label": "Motivo da Solicitação",
+        "type": "textarea",
+        "placeholder": "Informe o motivo da solicitação de férias",
+        "default_value": null,
+        "options": null,
+        "validations": [
+          {
+            "type": "required",
+            "value": null,
+            "message": "Este campo é obrigatório"
+          }
+        ],
+        "properties": {},
+        "conditional_logic": null,
+        "order": 4
+      },
+      {
+        "id": "gestor",
+        "name": "gestor",
+        "label": "Gestor Responsável",
+        "type": "select",
+        "placeholder": null,
+        "default_value": null,
+        "options": [
+          {
+            "value": "joao",
+            "label": "João Silva"
+          },
+          {
+            "value": "maria",
+            "label": "Maria Oliveira"
+          },
+          {
+            "value": "pedro",
+            "label": "Pedro Santos"
+          }
+        ],
+        "validations": [
+          {
+            "type": "required",
+            "value": null,
+            "message": "Este campo é obrigatório"
+          }
+        ],
+        "properties": {},
+        "conditional_logic": null,
+        "order": 5
+      }
+    ],
+    "layout": {
+      "columns": 1,
+      "sections": []
+    },
+    "theme": "default",
+    "metadata": {
+      "created_at": "2025-09-04T20:09:37.081256",
+      "ai_generated": true,
+      "source": "Claude",
+      "context": {
+        "category": "RH",
+        "department": "Geral"
+      }
+    }
+  },
+  "submission_config": {
+    "success_message": "Formulário enviado com sucesso!",
+    "redirect_url": null
+  },
+  "estimated_completion_time": 3
+}

@@ -1,0 +1,16 @@
+{
+  "dashboard": {
+    "title": "AI Agents Monitoring",
+    "panels": [
+      {
+        "title": "Agent Response Times",
+        "type": "graph",
+        "targets": [
+          {
+            "expr": "avg(http_request_duration_seconds) by (agent)"
+          }
+        ]
+      }
+    ]
+  }
+}

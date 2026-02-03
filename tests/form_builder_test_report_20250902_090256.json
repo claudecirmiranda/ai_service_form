@@ -1,0 +1,836 @@
+{
+  "timestamp": "2025-09-02T09:02:56.216461",
+  "duration_seconds": 0.190966,
+  "total_tests": 9,
+  "passed_tests": 8,
+  "failed_tests": 1,
+  "success_rate": 88.88888888888889,
+  "test_categories": {
+    "health": {
+      "passed": 1,
+      "failed": 0
+    },
+    "capabilities": {
+      "passed": 1,
+      "failed": 0
+    },
+    "templates": {
+      "passed": 1,
+      "failed": 0
+    },
+    "form": {
+      "passed": 5,
+      "failed": 1
+    }
+  },
+  "results": [
+    {
+      "test": "health_check",
+      "success": true,
+      "details": {
+        "form-builder": true
+      }
+    },
+    {
+      "test": "capabilities",
+      "success": true,
+      "details": {
+        "success": true,
+        "result": {
+          "agent": "Form Builder",
+          "capabilities": [
+            "create_form_schema",
+            "validate_form",
+            "optimize_form_fields",
+            "generate_form_from_requirements",
+            "estimate_completion_time",
+            "analyze_form_ux"
+          ],
+          "supported_field_types": [
+            "text",
+            "textarea",
+            "number",
+            "email",
+            "password",
+            "date",
+            "datetime",
+            "select",
+            "radio",
+            "checkbox",
+            "file",
+            "phone",
+            "url",
+            "currency"
+          ],
+          "available_validations": [
+            "required",
+            "minLength",
+            "maxLength",
+            "pattern",
+            "min",
+            "max",
+            "email",
+            "phone",
+            "url"
+          ]
+        }
+      }
+    },
+    {
+      "test": "templates",
+      "success": true,
+      "details": {
+        "success": true,
+        "result": {
+          "personal_info": [
+            {
+              "name": "full_name",
+              "label": "Nome Completo",
+              "type": "text",
+              "required": true
+            },
+            {
+              "name": "email",
+              "label": "E-mail",
+              "type": "email",
+              "required": true
+            },
+            {
+              "name": "phone",
+              "label": "Telefone",
+              "type": "phone",
+              "required": false
+            }
+          ],
+          "approval_info": [
+            {
+              "name": "justification",
+              "label": "Justificativa",
+              "type": "textarea",
+              "required": true
+            },
+            {
+              "name": "urgency",
+              "label": "Urgência",
+              "type": "select",
+              "options": [
+                {
+                  "value": "low",
+                  "label": "Baixa"
+                },
+                {
+                  "value": "medium",
+                  "label": "Média"
+                },
+                {
+                  "value": "high",
+                  "label": "Alta"
+                },
+                {
+                  "value": "critical",
+                  "label": "Crítica"
+                }
+              ],
+              "required": true
+            }
+          ],
+          "technical_support": [
+            {
+              "name": "issue_description",
+              "label": "Descrição do Problema",
+              "type": "textarea",
+              "required": true
+            },
+            {
+              "name": "error_screenshot",
+              "label": "Screenshot do Erro",
+              "type": "file",
+              "required": false
+            },
+            {
+              "name": "attempted_solutions",
+              "label": "Soluções Tentadas",
+              "type": "textarea",
+              "required": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "test": "form_creation_vacation_request",
+      "success": true,
+      "details": {
+        "success": true,
+        "result": {
+          "success": true,
+          "result": {
+            "form_schema": {
+              "id": "8627f1d2-6356-4e1c-8ee9-50c022a2dc31",
+              "name": "Solicitação de Férias",
+              "description": "Formulário para solicitação de aprovação de férias",
+              "fields": [
+                {
+                  "id": "employee_name",
+                  "name": "employee_name",
+                  "label": "Nome do Funcionário",
+                  "type": "text",
+                  "placeholder": "Digite seu nome completo",
+                  "default_value": null,
+                  "options": null,
+                  "validations": [
+                    {
+                      "type": "required",
+                      "value": null,
+                      "message": "Nome é obrigatório"
+                    }
+                  ],
+                  "properties": {},
+                  "conditional_logic": null,
+                  "order": 1
+                },
+                {
+                  "id": "employee_id",
+                  "name": "employee_id",
+                  "label": "ID do Funcionário",
+                  "type": "text",
+                  "placeholder": "Ex: EMP001",
+                  "default_value": null,
+                  "options": null,
+                  "validations": [
+                    {
+                      "type": "required",
+                      "value": null,
+                      "message": "ID é obrigatório"
+                    }
+                  ],
+                  "properties": {},
+                  "conditional_logic": null,
+                  "order": 2
+                },
+                {
+                  "id": "department",
+                  "name": "department",
+                  "label": "Departamento",
+                  "type": "select",
+                  "placeholder": null,
+                  "default_value": "ti",
+                  "options": [
+                    {
+                      "value": "ti",
+                      "label": "TI"
+                    },
+                    {
+                      "value": "rh",
+                      "label": "Recursos Humanos"
+                    },
+                    {
+                      "value": "vendas",
+                      "label": "Vendas"
+                    },
+                    {
+                      "value": "marketing",
+                      "label": "Marketing"
+                    }
+                  ],
+                  "validations": [
+                    {
+                      "type": "required",
+                      "value": null,
+                      "message": "Selecione o departamento"
+                    }
+                  ],
+                  "properties": {},
+                  "conditional_logic": null,
+                  "order": 3
+                },
+                {
+                  "id": "vacation_start",
+                  "name": "vacation_start",
+                  "label": "Data de Início das Férias",
+                  "type": "date",
+                  "placeholder": null,
+                  "default_value": null,
+                  "options": null,
+                  "validations": [
+                    {
+                      "type": "required",
+                      "value": null,
+                      "message": "Data de início é obrigatória"
+                    }
+                  ],
+                  "properties": {},
+                  "conditional_logic": null,
+                  "order": 4
+                },
+                {
+                  "id": "vacation_end",
+                  "name": "vacation_end",
+                  "label": "Data de Fim das Férias",
+                  "type": "date",
+                  "placeholder": null,
+                  "default_value": null,
+                  "options": null,
+                  "validations": [
+                    {
+                      "type": "required",
+                      "value": null,
+                      "message": "Data de fim é obrigatória"
+                    }
+                  ],
+                  "properties": {},
+                  "conditional_logic": null,
+                  "order": 5
+                },
+                {
+                  "id": "vacation_days",
+                  "name": "vacation_days",
+                  "label": "Número de Dias",
+                  "type": "number",
+                  "placeholder": null,
+                  "default_value": null,
+                  "options": null,
+                  "validations": [
+                    {
+                      "type": "required",
+                      "value": null,
+                      "message": "Número de dias é obrigatório"
+                    },
+                    {
+                      "type": "min",
+                      "value": 1,
+                      "message": "Mínimo 1 dia"
+                    },
+                    {
+                      "type": "max",
+                      "value": 30,
+                      "message": "Máximo 30 dias"
+                    }
+                  ],
+                  "properties": {
+                    "min": 1,
+                    "max": 30
+                  },
+                  "conditional_logic": null,
+                  "order": 6
+                },
+                {
+                  "id": "justification",
+                  "name": "justification",
+                  "label": "Justificativa",
+                  "type": "textarea",
+                  "placeholder": "Descreva a razão para as férias...",
+                  "default_value": null,
+                  "options": null,
+                  "validations": [
+                    {
+                      "type": "required",
+                      "value": null,
+                      "message": "Justificativa é obrigatória"
+                    }
+                  ],
+                  "properties": {
+                    "rows": 4
+                  },
+                  "conditional_logic": null,
+                  "order": 7
+                },
+                {
+                  "id": "urgency",
+                  "name": "urgency",
+                  "label": "Urgência",
+                  "type": "select",
+                  "placeholder": null,
+                  "default_value": "medium",
+                  "options": [
+                    {
+                      "value": "low",
+                      "label": "Baixa"
+                    },
+                    {
+                      "value": "medium",
+                      "label": "Média"
+                    },
+                    {
+                      "value": "high",
+                      "label": "Alta"
+                    }
+                  ],
+                  "validations": [
+                    {
+                      "type": "required",
+                      "value": null,
+                      "message": "Selecione a urgência"
+                    }
+                  ],
+                  "properties": {},
+                  "conditional_logic": null,
+                  "order": 8
+                }
+              ],
+              "layout": {
+                "columns": 1,
+                "sections": [
+                  {
+                    "title": "Informações do Funcionário",
+                    "fields": [
+                      "employee_name",
+                      "employee_id",
+                      "department"
+                    ]
+                  },
+                  {
+                    "title": "Detalhes das Férias",
+                    "fields": [
+                      "vacation_start",
+                      "vacation_end",
+                      "vacation_days"
+                    ]
+                  },
+                  {
+                    "title": "Justificativa e Urgência",
+                    "fields": [
+                      "justification",
+                      "urgency"
+                    ]
+                  }
+                ]
+              },
+              "theme": "modern",
+              "metadata": {
+                "created_at": "2025-09-02T12:02:56.117907",
+                "ai_generated": true,
+                "category": "rh",
+                "department": "ti"
+              }
+            },
+            "submission_config": {
+              "success_message": "Solicitação de férias enviada com sucesso! Você receberá uma resposta em até 48 horas.",
+              "redirect_url": null
+            },
+            "estimated_completion_time": 4
+          }
+        },
+        "form_schema": {
+          "id": "8627f1d2-6356-4e1c-8ee9-50c022a2dc31",
+          "name": "Solicitação de Férias",
+          "description": "Formulário para solicitação de aprovação de férias",
+          "fields": [
+            {
+              "id": "employee_name",
+              "name": "employee_name",
+              "label": "Nome do Funcionário",
+              "type": "text",
+              "placeholder": "Digite seu nome completo",
+              "default_value": null,
+              "options": null,
+              "validations": [
+                {
+                  "type": "required",
+                  "value": null,
+                  "message": "Nome é obrigatório"
+                }
+              ],
+              "properties": {},
+              "conditional_logic": null,
+              "order": 1
+            },
+            {
+              "id": "employee_id",
+              "name": "employee_id",
+              "label": "ID do Funcionário",
+              "type": "text",
+              "placeholder": "Ex: EMP001",
+              "default_value": null,
+              "options": null,
+              "validations": [
+                {
+                  "type": "required",
+                  "value": null,
+                  "message": "ID é obrigatório"
+                }
+              ],
+              "properties": {},
+              "conditional_logic": null,
+              "order": 2
+            },
+            {
+              "id": "department",
+              "name": "department",
+              "label": "Departamento",
+              "type": "select",
+              "placeholder": null,
+              "default_value": "ti",
+              "options": [
+                {
+                  "value": "ti",
+                  "label": "TI"
+                },
+                {
+                  "value": "rh",
+                  "label": "Recursos Humanos"
+                },
+                {
+                  "value": "vendas",
+                  "label": "Vendas"
+                },
+                {
+                  "value": "marketing",
+                  "label": "Marketing"
+                }
+              ],
+              "validations": [
+                {
+                  "type": "required",
+                  "value": null,
+                  "message": "Selecione o departamento"
+                }
+              ],
+              "properties": {},
+              "conditional_logic": null,
+              "order": 3
+            },
+            {
+              "id": "vacation_start",
+              "name": "vacation_start",
+              "label": "Data de Início das Férias",
+              "type": "date",
+              "placeholder": null,
+              "default_value": null,
+              "options": null,
+              "validations": [
+                {
+                  "type": "required",
+                  "value": null,
+                  "message": "Data de início é obrigatória"
+                }
+              ],
+              "properties": {},
+              "conditional_logic": null,
+              "order": 4
+            },
+            {
+              "id": "vacation_end",
+              "name": "vacation_end",
+              "label": "Data de Fim das Férias",
+              "type": "date",
+              "placeholder": null,
+              "default_value": null,
+              "options": null,
+              "validations": [
+                {
+                  "type": "required",
+                  "value": null,
+                  "message": "Data de fim é obrigatória"
+                }
+              ],
+              "properties": {},
+              "conditional_logic": null,
+              "order": 5
+            },
+            {
+              "id": "vacation_days",
+              "name": "vacation_days",
+              "label": "Número de Dias",
+              "type": "number",
+              "placeholder": null,
+              "default_value": null,
+              "options": null,
+              "validations": [
+                {
+                  "type": "required",
+                  "value": null,
+                  "message": "Número de dias é obrigatório"
+                },
+                {
+                  "type": "min",
+                  "value": 1,
+                  "message": "Mínimo 1 dia"
+                },
+                {
+                  "type": "max",
+                  "value": 30,
+                  "message": "Máximo 30 dias"
+                }
+              ],
+              "properties": {
+                "min": 1,
+                "max": 30
+              },
+              "conditional_logic": null,
+              "order": 6
+            },
+            {
+              "id": "justification",
+              "name": "justification",
+              "label": "Justificativa",
+              "type": "textarea",
+              "placeholder": "Descreva a razão para as férias...",
+              "default_value": null,
+              "options": null,
+              "validations": [
+                {
+                  "type": "required",
+                  "value": null,
+                  "message": "Justificativa é obrigatória"
+                }
+              ],
+              "properties": {
+                "rows": 4
+              },
+              "conditional_logic": null,
+              "order": 7
+            },
+            {
+              "id": "urgency",
+              "name": "urgency",
+              "label": "Urgência",
+              "type": "select",
+              "placeholder": null,
+              "default_value": "medium",
+              "options": [
+                {
+                  "value": "low",
+                  "label": "Baixa"
+                },
+                {
+                  "value": "medium",
+                  "label": "Média"
+                },
+                {
+                  "value": "high",
+                  "label": "Alta"
+                }
+              ],
+              "validations": [
+                {
+                  "type": "required",
+                  "value": null,
+                  "message": "Selecione a urgência"
+                }
+              ],
+              "properties": {},
+              "conditional_logic": null,
+              "order": 8
+            }
+          ],
+          "layout": {
+            "columns": 1,
+            "sections": [
+              {
+                "title": "Informações do Funcionário",
+                "fields": [
+                  "employee_name",
+                  "employee_id",
+                  "department"
+                ]
+              },
+              {
+                "title": "Detalhes das Férias",
+                "fields": [
+                  "vacation_start",
+                  "vacation_end",
+                  "vacation_days"
+                ]
+              },
+              {
+                "title": "Justificativa e Urgência",
+                "fields": [
+                  "justification",
+                  "urgency"
+                ]
+              }
+            ]
+          },
+          "theme": "modern",
+          "metadata": {
+            "created_at": "2025-09-02T12:02:56.117907",
+            "ai_generated": true,
+            "category": "rh",
+            "department": "ti"
+          }
+        }
+      }
+    },
+    {
+      "test": "form_creation_technical_support",
+      "success": false,
+      "details": {
+        "success": false,
+        "error": "Tarefa não reconhecida: Formulário para abertura de chamado de suporte técnico. Tarefas disponíveis: criar formulário, validar, otimizar"
+      }
+    },
+    {
+      "test": "form_creation_generic_form",
+      "success": true,
+      "details": {
+        "success": true,
+        "result": {
+          "success": true,
+          "result": {
+            "form_schema": {
+              "id": "56067df0-7d11-435b-9b9d-1f6a0852b5ae",
+              "name": "Formulário Personalizado",
+              "description": "Formulário gerado automaticamente",
+              "fields": [
+                {
+                  "id": "title",
+                  "name": "title",
+                  "label": "Título da Solicitação",
+                  "type": "text",
+                  "placeholder": null,
+                  "default_value": null,
+                  "options": null,
+                  "validations": [
+                    {
+                      "type": "required",
+                      "value": null,
+                      "message": "Título é obrigatório"
+                    }
+                  ],
+                  "properties": {},
+                  "conditional_logic": null,
+                  "order": 1
+                },
+                {
+                  "id": "description",
+                  "name": "description",
+                  "label": "Descrição",
+                  "type": "textarea",
+                  "placeholder": null,
+                  "default_value": null,
+                  "options": null,
+                  "validations": [
+                    {
+                      "type": "required",
+                      "value": null,
+                      "message": "Descrição é obrigatória"
+                    }
+                  ],
+                  "properties": {
+                    "rows": 5
+                  },
+                  "conditional_logic": null,
+                  "order": 2
+                }
+              ],
+              "layout": {},
+              "theme": "default",
+              "metadata": {
+                "created_at": "2025-09-02T12:02:56.159080",
+                "ai_generated": true
+              }
+            },
+            "submission_config": {
+              "success_message": "Formulário enviado com sucesso!",
+              "redirect_url": null
+            },
+            "estimated_completion_time": 2
+          }
+        },
+        "form_schema": {
+          "id": "56067df0-7d11-435b-9b9d-1f6a0852b5ae",
+          "name": "Formulário Personalizado",
+          "description": "Formulário gerado automaticamente",
+          "fields": [
+            {
+              "id": "title",
+              "name": "title",
+              "label": "Título da Solicitação",
+              "type": "text",
+              "placeholder": null,
+              "default_value": null,
+              "options": null,
+              "validations": [
+                {
+                  "type": "required",
+                  "value": null,
+                  "message": "Título é obrigatório"
+                }
+              ],
+              "properties": {},
+              "conditional_logic": null,
+              "order": 1
+            },
+            {
+              "id": "description",
+              "name": "description",
+              "label": "Descrição",
+              "type": "textarea",
+              "placeholder": null,
+              "default_value": null,
+              "options": null,
+              "validations": [
+                {
+                  "type": "required",
+                  "value": null,
+                  "message": "Descrição é obrigatória"
+                }
+              ],
+              "properties": {
+                "rows": 5
+              },
+              "conditional_logic": null,
+              "order": 2
+            }
+          ],
+          "layout": {},
+          "theme": "default",
+          "metadata": {
+            "created_at": "2025-09-02T12:02:56.159080",
+            "ai_generated": true
+          }
+        }
+      }
+    },
+    {
+      "test": "form_validation",
+      "success": true,
+      "details": {
+        "success": true,
+        "result": {
+          "success": true,
+          "result": {
+            "is_valid": true,
+            "errors": [],
+            "warnings": [],
+            "suggestions": []
+          }
+        }
+      }
+    },
+    {
+      "test": "form_optimization",
+      "success": true,
+      "details": {
+        "success": true,
+        "result": {
+          "success": true,
+          "result": {
+            "suggestions": [
+              {
+                "type": "layout",
+                "suggestion": "Considere dividir o formulário em seções ou páginas múltiplas",
+                "impact": "medium"
+              }
+            ],
+            "ux_score": 90,
+            "estimated_abandonment_rate": 5
+          }
+        }
+      }
+    },
+    {
+      "test": "form_preview",
+      "success": true,
+      "details": {
+        "success": true,
+        "result": {
+          "success": true,
+          "html": "\n        <div class=\"form-preview\">\n            <h2>Solicitação de Férias</h2>\n            <p>Formulário para solicitação de aprovação de férias</p>\n            <form>\n                \n            <div class=\"form-field\">\n                <label for=\"employee_name\">Nome do Funcionário *</label>\n                <input type=\"text\" id=\"employee_name\" name=\"employee_name\" \n                       placeholder=\"Digite seu nome completo\" required />\n            </div>\n        \n            <div class=\"form-field\">\n                <label for=\"employee_id\">ID do Funcionário *</label>\n                <input type=\"text\" id=\"employee_id\" name=\"employee_id\" \n                       placeholder=\"Ex: EMP001\" required />\n            </div>\n        \n            <div class=\"form-field\">\n                <label for=\"department\">Departamento *</label>\n                <select id=\"department\" name=\"department\" required>\n                    <option value=\"\">Selecione uma opção</option>\n                    <option value=\"ti\" selected>TI</option>\n<option value=\"rh\" >Recursos Humanos</option>\n<option value=\"vendas\" >Vendas</option>\n<option value=\"marketing\" >Marketing</option>\n\n                </select>\n            </div>\n        \n            <div class=\"form-field\">\n                <label for=\"vacation_start\">Data de Início das Férias *</label>\n                <input type=\"date\" id=\"vacation_start\" name=\"vacation_start\" \n                       placeholder=\"None\" required />\n            </div>\n        \n            <div class=\"form-field\">\n                <label for=\"vacation_end\">Data de Fim das Férias *</label>\n                <input type=\"date\" id=\"vacation_end\" name=\"vacation_end\" \n                       placeholder=\"None\" required />\n            </div>\n        \n            <div class=\"form-field\">\n                <label for=\"vacation_days\">Número de Dias *</label>\n                <input type=\"number\" id=\"vacation_days\" name=\"vacation_days\" \n                       placeholder=\"None\" required />\n            </div>\n        \n            <div class=\"form-field\">\n                <label for=\"justification\">Justificativa *</label>\n                <textarea id=\"justification\" name=\"justification\" rows=\"4\" \n                          placeholder=\"Descreva a razão para as férias...\" required></textarea>\n            </div>\n        \n            <div class=\"form-field\">\n                <label for=\"urgency\">Urgência *</label>\n                <select id=\"urgency\" name=\"urgency\" required>\n                    <option value=\"\">Selecione uma opção</option>\n                    <option value=\"low\" >Baixa</option>\n<option value=\"medium\" selected>Média</option>\n<option value=\"high\" >Alta</option>\n\n                </select>\n            </div>\n\n                <button type=\"submit\" class=\"btn-submit\">Enviar</button>\n            </form>\n        </div>\n        "
+        },
+        "html_size": 2857
+      }
+    }
+  ]
+}

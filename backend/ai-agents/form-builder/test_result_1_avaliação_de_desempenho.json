@@ -1,0 +1,151 @@
+{
+  "form_schema": {
+    "id": "1a9386ea-f515-4210-8178-ec9cfb707cb7",
+    "name": "Avaliação de Desempenho Trimestral",
+    "description": "Formulário para avaliação de desempenho trimestral de colaboradores",
+    "fields": [
+      {
+        "id": "nome",
+        "name": "nome",
+        "label": "Nome do Colaborador",
+        "type": "text",
+        "placeholder": "Digite o nome do colaborador",
+        "default_value": null,
+        "options": null,
+        "validations": [
+          {
+            "type": "required",
+            "value": null,
+            "message": "O nome do colaborador é obrigatório"
+          }
+        ],
+        "properties": {},
+        "conditional_logic": null,
+        "order": 1
+      },
+      {
+        "id": "cargo",
+        "name": "cargo",
+        "label": "Cargo",
+        "type": "text",
+        "placeholder": "Digite o cargo do colaborador",
+        "default_value": null,
+        "options": null,
+        "validations": [
+          {
+            "type": "required",
+            "value": null,
+            "message": "O cargo do colaborador é obrigatório"
+          }
+        ],
+        "properties": {},
+        "conditional_logic": null,
+        "order": 2
+      },
+      {
+        "id": "periodo",
+        "name": "periodo",
+        "label": "Período de Avaliação",
+        "type": "select",
+        "placeholder": "Selecione o período",
+        "default_value": null,
+        "options": [
+          {
+            "value": "1",
+            "label": "1º Trimestre"
+          },
+          {
+            "value": "2",
+            "label": "2º Trimestre"
+          },
+          {
+            "value": "3",
+            "label": "3º Trimestre"
+          },
+          {
+            "value": "4",
+            "label": "4º Trimestre"
+          }
+        ],
+        "validations": [
+          {
+            "type": "required",
+            "value": null,
+            "message": "O período de avaliação é obrigatório"
+          }
+        ],
+        "properties": {},
+        "conditional_logic": null,
+        "order": 3
+      },
+      {
+        "id": "desempenho",
+        "name": "desempenho",
+        "label": "Avaliação de Desempenho",
+        "type": "radio",
+        "placeholder": null,
+        "default_value": null,
+        "options": [
+          {
+            "value": "excelente",
+            "label": "Excelente"
+          },
+          {
+            "value": "bom",
+            "label": "Bom"
+          },
+          {
+            "value": "regular",
+            "label": "Regular"
+          },
+          {
+            "value": "insatisfatorio",
+            "label": "Insatisfatório"
+          }
+        ],
+        "validations": [
+          {
+            "type": "required",
+            "value": null,
+            "message": "A avaliação de desempenho é obrigatória"
+          }
+        ],
+        "properties": {},
+        "conditional_logic": null,
+        "order": 4
+      },
+      {
+        "id": "comentarios",
+        "name": "comentarios",
+        "label": "Comentários Adicionais",
+        "type": "textarea",
+        "placeholder": "Adicione comentários sobre o desempenho do colaborador",
+        "default_value": null,
+        "options": null,
+        "validations": [],
+        "properties": {},
+        "conditional_logic": null,
+        "order": 5
+      }
+    ],
+    "layout": {
+      "columns": 1,
+      "sections": []
+    },
+    "theme": "default",
+    "metadata": {
+      "created_at": "2025-09-04T20:09:31.068165",
+      "ai_generated": true,
+      "source": "Claude",
+      "context": {
+        "category": "RH",
+        "department": "TI"
+      }
+    }
+  },
+  "submission_config": {
+    "success_message": "Formulário enviado com sucesso!",
+    "redirect_url": null
+  },
+  "estimated_completion_time": 3
+}
